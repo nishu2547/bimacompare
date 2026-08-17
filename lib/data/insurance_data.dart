@@ -1,0 +1,123 @@
+import '../models/insurance_plan.dart';
+
+final List<InsurancePlan> insurancePlans = [
+  const InsurancePlan(
+    company: "Reliance Health Insurance",
+    planName: "Health Infinity Plan",
+    sumInsured: "₹10 Lakh",
+    premium: "From ₹850/month",
+    coverage: "Hospitalization + Cashless Claim",
+    roomRent: "Single Private Room",
+    waitingPeriod: "3 Years",
+    cashlessHospitals: "10000+",
+    website: "https://www.reliancegeneral.co.in",
+  ),
+
+  const InsurancePlan(
+    company: "Manipal Cigna",
+    planName: "ProHealth Prime",
+    sumInsured: "₹15 Lakh",
+    premium: "From ₹1200/month",
+    coverage: "Critical Illness + Hospital Cover",
+    roomRent: "No Limit",
+    waitingPeriod: "3 Years",
+    cashlessHospitals: "8500+",
+    website: "https://www.manipalcigna.com",
+  ),
+
+  const InsurancePlan(
+    company: "Star Health",
+    planName: "Family Health Optima",
+    sumInsured: "₹20 Lakh",
+    premium: "From ₹1500/month",
+    coverage: "Family Floater + Tax Benefit",
+    roomRent: "Single Private Room",
+    waitingPeriod: "2 Years",
+    cashlessHospitals: "14000+",
+    website: "https://www.starhealth.in/",
+  ),
+
+  const InsurancePlan(
+    company: "HDFC ERGO",
+    planName: "Optima Secure",
+    sumInsured: "₹10 Lakh",
+    premium: "From ₹1100/month",
+    coverage: "Health cover + Restore benefit",
+    roomRent: "No Room Rent Limit",
+    waitingPeriod: "3 Years",
+    cashlessHospitals: "13000+",
+    website: "https://www.hdfcergo.com",
+  ),
+
+  const InsurancePlan(
+    company: "Care Health Insurance",
+    planName: "Care Supreme",
+    sumInsured: "₹10 Lakh",
+    premium: "From ₹950/month",
+    coverage: "Hospitalization + Annual Health Checkup",
+    roomRent: "No Limit",
+    waitingPeriod: "3 Years",
+    cashlessHospitals: "11400+",
+    website: "https://www.careinsurance.com",
+  ),
+
+  const InsurancePlan(
+    company: "Niva Bupa",
+    planName: "ReAssure 2.0",
+    sumInsured: "₹15 Lakh",
+    premium: "From ₹1300/month",
+    coverage: "ReAssure benefit + Cashless treatment",
+    roomRent: "No Limit",
+    waitingPeriod: "3 Years",
+    cashlessHospitals: "10000+",
+    website: "https://www.nivabupa.com",
+  ),
+
+  const InsurancePlan(
+    company: "ICICI Lombard",
+    planName: "Elevate",
+    sumInsured: "₹10 Lakh",
+    premium: "From ₹1250/month",
+    coverage: "Customizable health insurance cover",
+    roomRent: "No Limit",
+    waitingPeriod: "3 Years",
+    cashlessHospitals: "9500+",
+    website: "https://www.icicilombard.com",
+  ),
+
+  const InsurancePlan(
+    company: "Aditya Birla Health",
+    planName: "Activ One",
+    sumInsured: "₹10 Lakh",
+    premium: "From ₹1000/month",
+    coverage: "Hospitalization + Wellness benefits",
+    roomRent: "Single Private Room",
+    waitingPeriod: "3 Years",
+    cashlessHospitals: "11000+",
+    website: "https://www.adityabirlacapital.com",
+  ),
+
+  const InsurancePlan(
+    company: "Tata AIG",
+    planName: "Medicare Premier",
+    sumInsured: "₹15 Lakh",
+    premium: "From ₹1400/month",
+    coverage: "Comprehensive health insurance",
+    roomRent: "No Limit",
+    waitingPeriod: "3 Years",
+    cashlessHospitals: "10000+",
+    website: "https://www.tataaig.com",
+  ),
+
+  const InsurancePlan(
+    company: "Bajaj Allianz",
+    planName: "Health Guard",
+    sumInsured: "₹10 Lakh",
+    premium: "From ₹1050/month",
+    coverage: "Individual and family health cover",
+    roomRent: "Single Private Room",
+    waitingPeriod: "3 Years",
+    cashlessHospitals: "8000+",
+    website: "https://www.bajajallianz.com",
+  ),
+];

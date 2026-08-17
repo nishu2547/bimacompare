@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "556731381982",
+    "firebase_url": "https://bimacompare-df73e-default-rtdb.firebaseio.com",
+    "project_id": "bimacompare-df73e",
+    "storage_bucket": "bimacompare-df73e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556731381982:android:e6ab1922140c1b4679aa4f",
+        "android_client_info": {
+          "package_name": "com.example.bimacompare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiC769ZPiFQx-kpGK9fB8b2vZkARY1aCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
