@@ -1,17 +1,54 @@
-# bimacompare
+# BimaCompare – Health Insurance Comparison Platform
 
-A new Flutter project.
+BimaCompare is a Flutter-based academic project designed to help users explore and compare health insurance plans according to their requirements.
 
-## Getting Started
+The application provides a simple interface for users to search for insurance plans, view recommendations, and submit insurance proposals.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- User Registration and Login
+- Health Insurance Plan Search
+- Recommended Insurance Plans
+- Detailed Insurance Plan Information
+- Proposal Submission
+- Admin Dashboard
+- Agent Dashboard
+- Proposal Assignment and Tracking
+- User Profile Management
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Technologies Used
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- Firebase Authentication
+- Firebase Realtime Database
+
+## Application Modules
+
+**Customer Module**
+- Register and log in
+- Search and compare insurance plans
+- View recommended plans
+- Submit proposals
+
+**Agent Module**
+- View assigned proposals
+- Update proposal status
+- Manage follow-ups
+
+**Admin Module**
+- Manage users and agents
+- Assign proposals to agents
+- Track proposal progress
+
+## Project Type
+
+Academic Project – Working Demo
+
+## Purpose
+
+This project was developed as part of an academic project to gain practical experience in Flutter application development and Firebase integration.
+
+## Disclaimer
+
+This application is developed for educational and demonstration purposes. Insurance plan information and premium amounts are indicative and should not be treated as official insurance quotations.
