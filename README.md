@@ -52,3 +52,14 @@ This project was developed as part of an academic project to gain practical expe
 ## Disclaimer
 
 This application is developed for educational and demonstration purposes. Insurance plan information and premium amounts are indicative and should not be treated as official insurance quotations.
+
+## Application Screenshots
+
+### Login Screen
+![Login Screen](login.jpeg)
+
+### Recommended Plans
+![Recommended Plans](recommended.jpeg)
+
+### Admin Dashboard
+![Admin Dashboard](admin%20dashboard.jpeg)
